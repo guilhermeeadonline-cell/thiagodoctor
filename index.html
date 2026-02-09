@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thiago | Consultoria de Elite Doctor Excellence</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --gold-primary: #D4AF37;
+            --gold-light: #F9E58B;
+            --space-dark: #05070A;
+            --space-card: #0D1117;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--space-dark); 
+            color: #E5E7EB;
+            overflow-x: hidden;
+        }
+
+        .font-luxury { font-family: 'Cinzel', serif; }
+
+        /* Fundo Estilo Universo */
+        .stars-bg {
+            background-image: 
+                radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.05) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(212, 175, 55, 0.08) 0%, transparent 40%);
+        }
+
+        /* Texto com Gradiente Dourado Metálico */
+        .gold-text {
+            background: linear-gradient(to bottom, #F9E58B 0%, #D4AF37 50%, #B8860B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Foto do Thiago com Efeito de Aura Profissional */
+        .aura-container {
+            position: relative;
+            z-index: 10;
+        }
+        .aura-glow {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 120%;
+            height: 120%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
+            z-index: -1;
+            border-radius: 50%;
+        }
+        .photo-border {
+            border: 2px solid rgba(212, 175, 55, 0.5);
+            padding: 8px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), transparent);
+        }
+        .img-thiago {
+            width: 420px;
+            height: 420px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--gold-primary);
+            box-shadow: 0 0 50px rgba(0,0,0,0.8);
+        }
+
+        /* Selo de Consultor Oficial */
+        .badge-premium {
+            background: rgba(13, 17, 23, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            padding: 15px 25px;
+            border-radius: 0 20px 0 20px;
+            position: absolute;
+            bottom: 30px;
+            right: -10px;
+            z-index: 30;
+        }
+
+        /* Botão WhatsApp Premium */
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.25);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .btn-whatsapp:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(37, 211, 102, 0.45);
+        }
+
+        /* Scrollbar Dourada */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--space-dark); }
+        ::-webkit-scrollbar-thumb { background: var(--gold-primary); border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 top-0 py-6 px-10 flex justify-between items-center transition-all bg-black/50 backdrop-blur-xl border-b border-white/5">
+        <div class="flex items-center gap-3">
+            <div class="text-2xl font-luxury tracking-widest gold-text font-bold uppercase">Doctor Excellence</div>
+        </div>
+        <div class="hidden md:flex gap-10 text-[10px] font-bold uppercase tracking-[0.2em]">
+            <a href="#inicio" class="hover:text-gold-primary transition">Início</a>
+            <a href="#consultoria" class="hover:text-gold-primary transition">Consultoria</a>
+        </div>
+        <div class="md:hidden">
+             <i class="fas fa-bars text-gold-primary"></i>
+        </div>
+    </nav>
+
+    <section id="inicio" class="relative min-h-screen flex items-center stars-bg pt-20">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            
+            <div data-aos="fade-right" data-aos-duration="1200">
+                <h2 class="text-gold-primary font-bold tracking-[0.4em] text-xs mb-4 uppercase">Projetando o Futuro</h2>
+                <h1 class="text-5xl md:text-7xl font-luxury leading-tight mb-8">
+                    Seu Legado na <br> <span class="gold-text uppercase">Odontologia</span>
+                </h1>
+                <p class="text-gray-400 text-lg mb-10 max-w-lg font-light leading-relaxed border-l-2 border-gold-primary pl-6">
+                    Muito mais que um consultório, entregamos uma experiência de elite. Planejamos o seu sucesso com a tecnologia Gnatus e a visão estratégica de quem lidera o mercado nacional.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-6">
+                    <a href="https://api.whatsapp.com/message/OS4IUGYXLXH6H1?autoload=1&app_absent=0" class="btn-whatsapp px-10 py-5 rounded-full text-white font-extrabold flex items-center justify-center gap-4 text-xl group">
+                        <i class="fab fa-whatsapp text-2xl animate-pulse"></i>
+                        FALAR COM O THIAGO
+                    </a>
+                </div>
+            </div>
+
+            <div class="aura-container flex justify-center" data-aos="zoom-in" data-aos-duration="1500">
+                <div class="aura-glow"></div>
+                <div class="photo-border shadow-2xl">
+                    <img src="thiago.jpg" alt="Thiago Consultor Doctor Excellence" class="img-thiago">
+                </div>
+                
+                <div class="badge-premium" data-aos="fade-left" data-aos-delay="600">
+                    <div class="flex items-center gap-4">
+                        <div class="text-gold-primary text-3xl">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div>
+                            <p class="text-[9px] text-gray-500 font-bold tracking-[0.2em] uppercase">Consultor Oficial</p>
+                            <h4 class="font-luxury text-white text-xl tracking-tighter">THIAGO GNATUS</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="consultoria" class="py-32 relative bg-gradient-to-b from-transparent to-black">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-24">
+                <h3 class="font-luxury text-3xl gold-text uppercase tracking-widest">O Padrão Doctor Excellence</h3>
+                <div class="h-px w-40 bg-gold-primary/30 mx-auto mt-6"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/5 border border-white/10 p-10 rounded-3xl hover:border-gold-primary/50 transition-all group" data-aos="fade-up">
+                    <div class="text-gold-primary text-4xl mb-6 group-hover:scale-110 transition"><i class="fas fa-drafting-compass"></i></div>
+                    <h4 class="font-luxury text-xl mb-4 text-white">Projetos Exclusivos</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">Planejamento técnico e arquitetônico focado na máxima performance e fluxo clínico.</p>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-10 rounded-3xl hover:border-gold-primary/50 transition-all group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-gold-primary text-4xl mb-6 group-hover:scale-110 transition"><i class="fas fa-microchip"></i></div>
+                    <h4 class="font-luxury text-xl mb-4 text-white">Tecnologia de Ponta</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">Equipamentos Gnatus de última geração com suporte total e garantia de fábrica.</p>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-10 rounded-3xl hover:border-gold-primary/50 transition-all group" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-gold-primary text-4xl mb-6 group-hover:scale-110 transition"><i class="fas fa-chart-line"></i></div>
+                    <h4 class="font-luxury text-xl mb-4 text-white">Gestão Estratégica</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">Mentoria especializada sobre retorno de investimento e montagem inteligente de clínicas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 border-t border-white/5 text-center">
+        <div class="container mx-auto px-6">
+            <h2 class="font-luxury gold-text text-2xl mb-8 tracking-[0.3em] uppercase">Doctor Excellence</h2>
+            <div class="flex justify-center gap-10 mb-10 text-gray-500">
+                <a href="https://www.instagram.com/thiagodoctorexcellence/" target="_blank" class="hover:text-gold-primary transition duration-300"><i class="fab fa-instagram text-2xl"></i></a>
+            </div>
+            <p class="text-[9px] text-gray-600 tracking-[0.6em] uppercase">© 2026 Thiago Consultoria Gnatus</p>
+        </div>
+    </footer>
+
+    <a href="https://api.whatsapp.com/message/OS4IUGYXLXH6H1?autoload=1&app_absent=0" target="_blank" class="fixed bottom-10 right-10 z-[100] btn-whatsapp w-16 h-16 rounded-full flex items-center justify-center text-3xl text-white shadow-2xl border-2 border-white/10">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            duration: 1000,
+            easing: 'ease-in-out'
+        });
+    </script>
+</body>
+</html>
